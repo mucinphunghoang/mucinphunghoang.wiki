@@ -7,4 +7,8 @@ https://phunghoang.net/bom-nap-muc-may-in-quan-9/
 https://phunghoang.net/bom-nap-muc-may-in-quan-12/
 https://phunghoang.net/bom-nap-muc-may-in-quan-go-vap/
 https://phunghoang.net/bom-nap-muc-may-in-binh-thanh/
-https://phunghoang.net/bom-nap-muc-may-in-quan-thu-duc/
+https://phunghoang.net/bom-nap-muc-may-in-thu-duc/
+https://phunghoang.net/cai-win-tan-noi/
+https://phunghoang.net/bom-muc-in-khu-vuc-di-an/
+https://phunghoang.net/bom-muc-in-khu-vuc-thuan-an/
+https://phunghoang.net/bom-muc-in-khu-vuc-thu-dau-mot/
