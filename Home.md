@@ -11,4 +11,4 @@ https://phunghoang.net/bom-nap-muc-may-in-thu-duc/
 https://phunghoang.net/cai-win-tan-noi/
 https://phunghoang.net/bom-muc-in-khu-vuc-di-an/
 https://phunghoang.net/bom-muc-in-khu-vuc-thuan-an/
-https://phunghoang.net/bom-muc-in-khu-vuc-thu-dau-mot/
+https://phunghoang.net/bom-muc-in-di-an-thuan-an-thu-dau-mot/
